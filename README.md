@@ -44,13 +44,13 @@ python verificar_firma.py
 ## Ejemplos de ejecucion
 
 ### explorar_hashes.py
-![explorar hashes](ejemplos_ejecucion\explorar_hashes.png)
+![explorar hashes](ejemplos_ejecucion/explorar_hashes.png)
 
 ### hibp_check.py
-![](ejemplos_ejecucion\hibp.png)
+![](ejemplos_ejecucion/hibp.png)
 
 ### generar_manifiesto.py
-![](ejemplos_ejecucion\generar_manifesto.png)
+![](ejemplos_ejecucion/generar_manifesto.png)
 
 
 ### verificar_paquete.py, archivo sin modificar
@@ -66,11 +66,11 @@ Todos los archivos estan bien.
 ```
 
 ### verificar_paquete.py despues de modificar un byte en licencia.txt
-![](ejemplos_ejecucion\ver_paque_modf.png)
+![](ejemplos_ejecucion/ver_paque_modf.png)
 
 
 ### verificar_firma.py, despues de cambiar un caracter en SHA256SUMS.txt
-![](ejemplos_ejecucion\ver_firma_invalido.png)
+![](ejemplos_ejecucion/ver_firma_invalido.png)
 
 ---
 
